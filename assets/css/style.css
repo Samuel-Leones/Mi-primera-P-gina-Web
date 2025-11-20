@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background-color: #a9a9a9;
+}
+
+.encabezado {
+    background-color: rgba(111, 111, 111, 0.671);
+    border-radius: 10%;
+    width: auto;
+    height: 4rem;
+    margin: 1rem;
+    box-sizing: border-box;
+}
+
+.encabezado h1 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    padding: 0.6rem;
+    text-shadow: 4px 10px 7px rgb(0, 0, 0);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(111, 111, 111, 0.671);
+    border-radius: 10%;
+    width: auto;
+    height: 4rem;
+    margin: 1rem;
+    box-sizing: border-box;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0.4rem;
+    margin: 0.2rem;
+    font-size: 1.1rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: rgb(217, 201, 29);
+    font-weight: bold;
+}
+
+main {
+    background-color: rgba(111, 111, 111, 0.671);
+    width: auto;
+    height: auto;
+    margin: 1rem;
+    box-sizing: border-box;
+}
+
+.div_inicio, .div_sobre_mi, .div_informacion, .footer{
+    border: 2px solid black;
+    border-radius: 10%;
+    width: 95%;
+    height: 100%;
+    box-sizing: border-box;
+    margin: 1rem 0 1rem 2rem;
+    padding: 0.3rem;
+}
+
+.parrafo {
+    text-align: center;
+    margin: 0.5rem;
+    font-weight: 500;
+}
+
+.div_inicio:hover,
+.div_sobre_mi:hover,
+.div_informacion:hover,
+footer:hover {
+    transform: scale(1.05);
+    transition: transform 0.4s ease;
+}
+
+.div_sobre_mi img {
+    display: block;
+    margin: 1rem auto;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.div_informacion ul{
+    margin: 1rem;
+    padding: 0.5rem;
+}
+
+.div_informacion ul li { 
+    padding: 0.5rem;
+}
+
+.headers {
+    text-align: center;
+    color: rgb(217, 201, 29);
+    margin: 1rem;
+}
+
+footer {
+    background-color: rgba(111, 111, 111, 0.671);
+    width: auto;
+    height: 15rem;
+    margin: 1rem;
+    box-sizing: border-box;
+}
+
+footer h3 {
+    padding: 1rem;
+}
+
+.footer p {
+    margin-left: 1rem;
+    padding: 0.2rem;
+}
+
+.footer ul {
+    margin-left: 2rem;
+    display: flex;
+    gap: 1rem;  
+    justify-content: center;
+    align-items: center;
+}
+
+footer ul li {
+    list-style: none;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: rgb(139, 10, 10);
+}
+
+footer ul li a:hover {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
